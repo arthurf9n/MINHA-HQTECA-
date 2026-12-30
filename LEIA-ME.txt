@@ -1,0 +1,7 @@
+MINHA HQTECA — pacote atualizado
+
+Envie TODOS os arquivos desta pasta para a raiz do repositório GitHub Pages, substituindo o index.html anterior.
+
+Inclui: index.html atualizado, logo, 9 capas já existentes e 10 capas cortadas de Guerras Secretas (#00–#09).
+
+Os arquivos CBR não estão incluídos no pacote. Depois de publicar o site, adicione os CBRs pelo botão “Adicionar arquivos CBR” no próprio site para mantê-los no armazenamento local do navegador.
